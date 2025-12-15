@@ -1,0 +1,7 @@
+plotly
+streamlit_plotly_events
+streamlit
+astropy
+numpy
+pandas
+scipy
